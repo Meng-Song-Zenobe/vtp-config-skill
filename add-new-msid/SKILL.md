@@ -89,6 +89,11 @@ Save to `C:\Code\VTP-trial\site_data_analytics\2026 <Season>\` as
 is the season's unopt simulation date (winter 2026: `20261026`) and goes in the
 registries' `unopt_simulation_date`.
 
+Add the new MSID to the update-baselines skill's
+`~/.claude/skills/update-baselines/sites.csv`
+(`msid_id,label,s3_folder,feeders,note`; feeders empty for the site total file,
+`1+2` to sum feeders) so later seasonal updates include it.
+
 If AWS says the SSO token has expired, ask the user to run
 `! aws sso login --profile aws_ca`.
 
